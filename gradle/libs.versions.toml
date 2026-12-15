@@ -2,8 +2,8 @@
 agp = "9.5.3"
 kotlin = "2.4.21"
 
-yukihook = "1.5.1"
-kavaref = "1.1.1"
+yukihook = "1.5.2"
+kavaref = "1.2.0"
 libxposed = "102.0.0"
 ksp = "2.3.12"
 junit = "4.13.2"
